@@ -2,7 +2,7 @@
 
 哔哩哔哩空降助手是一个需要 Xposed 框架的模块。它使用 SponsorBlock 社区片段数据，在哔哩哔哩国内版播放视频时跳过或标记赞助内容、片头、自我推广等片段。
 
-[下载最新版本](https://github.com/Xposed-Modules-Repo/io.github.bitstandbyyou.bilisb/releases/latest) · [国内下载（123 网盘）](https://1818248298.share.123pan.cn/123pan/PGo3jv-8iReH?pwd=vG4N) · [项目源码](https://github.com/BitStandByYou/BiliSponsorBlock)
+[下载最新版本](https://github.com/Xposed-Modules-Repo/io.github.bitstandbyyou.bilisb/releases/latest) · [国内下载（蓝奏云）](https://wwanw.lanzouq.com/b0kphx7oh)（密码：`73d0`） · [项目源码](https://github.com/BitStandByYou/BiliSponsorBlock)
 
 ## 适用范围
 
