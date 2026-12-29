@@ -19,6 +19,7 @@
 ## 功能
 
 - 自动跳过片段；也可改为手动点击跳过，或只把静音类片段静音（三种方式三选一）。
+- 自动跳过片段后，手动把进度条拉回该片段（或片段开始前几秒），本次进入不再自动跳过；可在设置中关闭。
 - 首页推荐会隐藏带整段视频推广标签的视频卡片；播放页“更多视频”和 UP 主投稿列表会隐藏带“整段广告”标签的视频；关注流/动态中命中“整段广告”标签后会移除整条动态。可通过设置中的“隐藏恰饭推广视频”关闭。
 - 对标记为静音的片段静音播放。
 - 在播放器进度条显示不同类别的片段标记（使用内置分类配色）。
@@ -32,8 +33,8 @@
 截图以缩略尺寸展示，点击图片可查看原图。
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/BitStandByYou/BiliSponsorBlock/master/docs/%E6%95%88%E6%9E%9C%E5%9B%BE/%E5%8A%9F%E8%83%BD%E8%AE%BE%E7%BD%AE.png"><img src="https://raw.githubusercontent.com/BitStandByYou/BiliSponsorBlock/master/docs/%E6%95%88%E6%9E%9C%E5%9B%BE/%E5%8A%9F%E8%83%BD%E8%AE%BE%E7%BD%AE.png" width="220" alt="SponsorBlock 功能设置界面"></a>
-  <a href="https://raw.githubusercontent.com/BitStandByYou/BiliSponsorBlock/master/docs/%E6%95%88%E6%9E%9C%E5%9B%BE/%E6%92%AD%E6%94%BE%E5%99%A8%E7%89%87%E6%AE%B5%E6%A0%87%E8%AE%B0.jpg"><img src="https://raw.githubusercontent.com/BitStandByYou/BiliSponsorBlock/master/docs/%E6%95%88%E6%9E%9C%E5%9B%BE/%E6%92%AD%E6%94%BE%E5%99%A8%E7%89%87%E6%AE%B5%E6%A0%87%E8%AE%B0.jpg" width="220" alt="播放器进度条片段标记"></a>
+  <a href="https://raw.githubusercontent.com/BitStandByYou/BiliSponsorBlock/master/%E6%95%88%E6%9E%9C%E5%9B%BE/%E5%8A%9F%E8%83%BD%E8%AE%BE%E7%BD%AE.png"><img src="https://raw.githubusercontent.com/BitStandByYou/BiliSponsorBlock/master/%E6%95%88%E6%9E%9C%E5%9B%BE/%E5%8A%9F%E8%83%BD%E8%AE%BE%E7%BD%AE.png" width="220" alt="SponsorBlock 功能设置界面"></a>
+  <a href="https://raw.githubusercontent.com/BitStandByYou/BiliSponsorBlock/master/%E6%95%88%E6%9E%9C%E5%9B%BE/%E6%92%AD%E6%94%BE%E5%99%A8%E7%89%87%E6%AE%B5%E6%A0%87%E8%AE%B0.jpg"><img src="https://raw.githubusercontent.com/BitStandByYou/BiliSponsorBlock/master/%E6%95%88%E6%9E%9C%E5%9B%BE/%E6%92%AD%E6%94%BE%E5%99%A8%E7%89%87%E6%AE%B5%E6%A0%87%E8%AE%B0.jpg" width="220" alt="播放器进度条片段标记"></a>
 </p>
 
 ## 安装与启用
@@ -53,6 +54,7 @@
 | --- | --- |
 | 启用 SponsorBlock | 模块总开关。关闭后不再处理片段。 |
 | 跳过方式 | 三选一：**自动跳过**（命中即跳过）/ **手动跳过**（片段内显示按钮，点按才跳）/ **片段静音**（只静音静音类片段，不跳过任何片段）。 |
+| 手动拉回后不重复跳过 | 自动跳过某片段后，手动把进度条拉回该片段（或片段开始前几秒），本次进入不再自动跳过。 |
 | 跳过类别 | 选择要处理哪些类别的片段。 |
 | 界面显示 | 控制跳过提示、进度条标记、剩余时长扣减、跳过统计。 |
 | 隐藏恰饭推广视频 | 首页推荐隐藏带任一整段视频标签的卡片；播放页“更多视频”和 UP 主投稿隐藏带“整段广告”标签的视频；关注流/动态命中“整段广告”后移除整条动态。 |
